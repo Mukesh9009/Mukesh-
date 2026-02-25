@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mukesh Singh Official</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0f0f0f;color:white;}
+
+header{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+background:linear-gradient(-45deg,#ff0000,#ff7300,#ff00c8,#0066ff);
+background-size:400% 400%;
+animation:gradient 8s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header h1{font-size:3rem;font-weight:800;}
+header p{margin-top:10px;}
+
+section{padding:50px 20px;text-align:center;}
+section h2{margin-bottom:30px;color:#ff0000;}
+
+.video-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.video-card{
+position:relative;
+overflow:hidden;
+border-radius:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.video-card img{
+width:100%;
+display:block;
+border-radius:15px;
+}
+
+.video-card:hover{
+transform:scale(1.05);
+}
+
+.play-btn{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:50px;
+color:white;
+text-shadow:0 0 20px black;
+}
+
+footer{
+background:#111;
+padding:20px;
+text-align:center;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MUKESH SINGH OFFICIAL</h1>
+<p>Enter The Dark World of Mystery & Horror 👁️</p>
+</header>
+
+<section>
+<h2>Latest Horror Shorts</h2>
+
+<div class="video-grid">
+
+<a href="https://youtube.com/watch?v=GfbaIgLTHac" target="_blank">
+<div class="video-card">
+<img src="https://img.youtube.com/vi/GfbaIgLTHac/maxresdefault.jpg">
+<div class="play-btn">▶</div>
+</div>
+</a>
+
+<a href="https://youtube.com/watch?v=rIxYoljG7Fo" target="_blank">
+<div class="video-card">
+<img src="https://img.youtube.com/vi/rIxYoljG7Fo/maxresdefault.jpg">
+<div class="play-btn">▶</div>
+</div>
+</a>
+
+<a href="https://youtube.com/watch?v=T6fqwf83ro4" target="_blank">
+<div class="video-card">
+<img src="https://img.youtube.com/vi/T6fqwf83ro4/maxresdefault.jpg">
+<div class="play-btn">▶</div>
+</div>
+</a>
+
+<a href="https://youtube.com/watch?v=BLnavYiKOOM" target="_blank">
+<div class="video-card">
+<img src="https://img.youtube.com/vi/BLnavYiKOOM/maxresdefault.jpg">
+<div class="play-btn">▶</div>
+</div>
+</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 Mukesh Singh Official
+</footer>
+
+</body>
+</html>
